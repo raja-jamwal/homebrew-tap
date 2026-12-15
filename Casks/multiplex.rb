@@ -1,6 +1,6 @@
 cask "multiplex" do
-  version "0.20.2"
-  sha256 "1fd06798d3e9abca1181f961fd17bd35284faf51b6f707578319bbfae149b425"
+  version "0.20.3"
+  sha256 "5d7039fbe5723e54279e557eacc4a4de3cfe92f2a4b0869e7501d8020fc216f2"
 
   url "https://github.com/raja-jamwal/homebrew-tap/releases/download/v#{version}/Multiplex-#{version}.dmg"
   name "Multiplex"

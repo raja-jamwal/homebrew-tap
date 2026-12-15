@@ -3,6 +3,14 @@
     <channel>
         <title>Multiplex</title>
         <item>
+            <title>0.20.3</title>
+            <pubDate>Tue, 15 Dec 2026 18:22:23 +0530</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.20.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/raja-jamwal/homebrew-tap/releases/download/v0.20.3/Multiplex-0.20.3.dmg" length="35789689" type="application/octet-stream" sparkle:edSignature="Y3D6cbEZd0NAnYuxfuSncP1KtLW5F0CjfHXmpeqLTTg+HzwQ9aBvP8dVMwmxEW+ryRPbOq/SgNK5U6HspDpHAQ=="/>
+        </item>
+        <item>
             <title>0.20.2</title>
             <pubDate>Wed, 18 Nov 2026 11:38:41 +0530</pubDate>
             <sparkle:version>23</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.20.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/raja-jamwal/homebrew-tap/releases/download/v0.20.1/Multiplex-0.20.1.dmg" length="35743234" type="application/octet-stream" sparkle:edSignature="VpfCXlRmY3ZLfXTS57WrdE7shD83J3A5GF4w/ADzRMHpGoYke3moKUz8eldp+LRVcGAPrK40mkv4AXCVAdSrDg=="/>
-        </item>
-        <item>
-            <title>0.20.0</title>
-            <pubDate>Wed, 18 Nov 2026 08:52:37 +0530</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.20.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/raja-jamwal/homebrew-tap/releases/download/v0.20.0/Multiplex-0.20.0.dmg" length="35656408" type="application/octet-stream" sparkle:edSignature="r4sfIA9lSGj7ODRmTVljhoZ1F+R0lrwSqpbnBO8t2SZc4Yx0H4szGBUQeuPfSThrEamr2/5UIJC7sP6m7oRHAA=="/>
         </item>
         <item>
             <title>0.14.0</title>
